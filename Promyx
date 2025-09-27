@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>നിങ്ങളുടെ കമ്പനിയുടെ പേര് | Digital Marketing Agency</title>
+  <meta name="description" content="SEO, Social Media, Performance Marketing, Website & Branding സേവനങ്ങൾ നൽകുന്ന ഡിജിറ്റൽ മാർക്കറ്റിങ് ഏജൻസി. Contact today for a free strategy call.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0d6efd">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{ --brand:#0d6efd; }
+    body{ scroll-behavior:smooth; }
+    .navbar-brand{ font-weight:700; letter-spacing:.3px; }
+    .hero{ background:linear-gradient(180deg, rgba(13,110,253,.06), rgba(13,110,253,.0)), #fff; }
+    .hero h1{ font-weight:800; line-height:1.2; }
+    .section-title{ font-weight:800; }
+    .service-card{ border:1px solid #eee; border-radius:14px; transition:all .25s ease; height:100%; }
+    .service-card:hover{ transform:translateY(-4px); box-shadow:0 12px 30px rgba(0,0,0,.06); }
+    .avatar{ width:90px; height:90px; border-radius:50%; object-fit:cover; }
+    .badge-dot{ display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--brand); margin-right:8px; }
+    footer a{ text-decoration:none; }
+    .required::after{ content:" *"; color:#dc3545; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand text-primary" href="#">PROMYX</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary ms-lg-3">Free Strategy Call</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero py-5 py-lg-6">
+    <div class="container py-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="badge bg-light text-primary border">Growth Focused</span>
+          <h1 class="mt-3">A digital marketing partner that focuses on ROI</h1>
+          <p class="lead text-secondary mt-2">
+            SEO, Social Media Ads, Performance Marketing,website & branding -- Measurable results for business [KPI] [CPL/ROAS] Targete [Plan → Launch → Optimize] action
+          </p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#services" class="btn btn-primary btn-lg">Our services</a>
+            <a href="#contact" class="btn btn-outline-primary btn-lg">Quote നേടൂ</a>
+          </div>
+          <ul class="list-unstyled d-flex flex-wrap gap-3 mt-4 text-secondary">
+            <li><span class="badge-dot"></span>Data-driven Strategy</li>
+            <li><span class="badge-dot"></span>Transparent Reporting</li>
+            <li><span class="badge-dot"></span>Fast Delivery</li>
+          </ul>
+        </div>
+        <div class="col-lg-5">
+          <div class="p-4 p-lg-5 bg-white border rounded-4 shadow-sm">
+            <h5 class="mb-3">Free Audit നേടൂ</h5>
+            <form>
+              <div class="mb-3">
+                <label class="form-label required">പേര്</label>
+                <input type="text" class="form-control" placeholder="പൂർണ്ണ പേര്">
+              </div>
+              <div class="mb-3">
+                <label class="form-label required">ഫോൺ</label>
+                <input type="tel" class="form-control" placeholder="+91 XXXXX XXXXX">
+              </div>
+              <div class="mb-3">
+                <label class="form-label required">ഇമെയിൽ</label>
+                <input type="email" class="form-control" placeholder="name@company.com">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">ബിസിനസ്/വെബ്സൈറ്റ്</label>
+                <input type="text" class="form-control" placeholder="yourdomain.com">
+              </div>
+              <button type="submit" class="btn btn-primary w-100">Request Audit</button>
+              <small class="text-secondary d-block mt-2">We'll get back within 24h.</small>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Services -->
+  <section id="services" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-3">Services</h2>
+      <p class="text-center text-secondary mb-5">ഫണൽ ആധാരമാക്കി പ്ലാൻ ചെയ്ത്, ടെസ്റ്റിംഗ്-ഒപ്റ്റിമൈസേഷൻ വഴി ROI പരമാവധി.</p>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="p-4 service-card">
+            <h5>SEO</h5>
+            <p class="text-secondary">Tech SEO, Content, Link Building, Local SEO -- ഓർഗാനിക് ട്രാഫിക് വർധന.</p>
+            <ul class="text-secondary">
+              <li>Keyword Research</li>
+              <li>On-page & Tech</li>
+              <li>Content Plan</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="p-4 service-card">
+            <h5>Performance Ads</h5>
+            <p class="text-secondary">Meta/Google Ads -- Leads & Sales ലക്ഷ്യ KPI അനുസരിച്ച്.</p>
+            <ul class="text-secondary">
+              <li>Funnel Setup</li>
+              <li>A/B Testing</li>
+              <li>ROAS Tracking</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="p-4 service-card">
+            <h5>Social Media</h5>
+            <p class="text-secondary">Content Calendar, Creatives, Community Management.</p>
+            <ul class="text-secondary">
+              <li>Brand Tone</li>
+              <li>Reels/Shorts</li>
+              <li>Influencer Collab</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="p-4 service-card">
+            <h5>Web & Branding</h5>
+            <p class="text-secondary">Lightning-fast Landing Pages, Brand Kit, Copywriting.</p>
+            <ul class="text-secondary">
+              <li>UX Wireframe</li>
+              <li>CMS/NoCode</li>
+              <li>Analytics Setup</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-3">OUR TEAM</h2>
+      <p class="text-center text-secondary mb-5">ഒന്നിച്ചു പ്രവർത്തിക്കുന്ന നാല് വിദഗ്ധർ -- strategy, creative, media, tech.</p>
+      <div class="row g-4">
+        <!-- Member 1 -->
+        <div class="col-sm-6 col-lg-3">
+          <div class="bg-white border rounded-4 p-4 h-100 text-center">
+            <img class="IMG_20250911-205912.png" src="https://via.placeholder.com/90" alt="Member 1">
+            <h6 class="mb-1">HISHAM</h6>
+            <small class="text-secondary d-block mb-2">Performance Lead</small>
+            <p class="text-secondary">Paid Media Strategy, Attribution, CEO.</p>
+          </div>
+        </div>
+        <!-- Member 2 -->
+        <div class="col-sm-6 col-lg-3">
+          <div class="bg-white border rounded-4 p-4 h-100 text-center">
+            <img class="avatar mb-3" src="https://via.placeholder.com/90" alt="Member 2">
+            <h6 class="mb-1">SANIYA</h6>
+            <small class="text-secondary d-block mb-2">SEO Specialist</small>
+            <p class="text-secondary">Technical SEO, Content, Local SEO.</p>
+          </div>
+        </div>
+        <!-- Member 3 -->
+        <div class="col-sm-6 col-lg-3">
+          <div class="bg-white border rounded-4 p-4 h-100 text-center">
+            <img class="avatar mb-3" src="https://via.placeholder.com/90" alt="Member 3">
+            <h6 class="mb-1">RAZAL</h6>
+            <small class="text-secondary d-block mb-2">Creative Strategist</small>
+            <p class="text-secondary">Brand Voice, Scripts, Visual Direction.</p>
+          </div>
+        </div>
+        <!-- Member 4 -->
+        <div class="col-sm-6 col-lg-3">
+          <div class="bg-white border rounded-4 p-4 h-100 text-center">
+            <img class="avatar mb-3" src="https://via.placeholder.com/90" alt="Member 4">
+            <h6 class="mb-1">SAHIL</h6>
+            <small class="text-secondary d-block mb-2">Web Engineer</small>
+            <p class="text-secondary">Landing Pages, Analytics, Automation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h2 class="section-title mb-3">എന്തുകൊണ്ട് ഞങ്ങൾ?</h2>
+          <ul class="text-secondary">
+            <li>Goal-first planning: KPIs, Benchmarks, Budgets</li>
+            <li>Rapid experiments: Creative & audience testing</li>
+            <li>Clean tracking: GA4, Pixels, Server-side options</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="p-4 p-lg-5 bg-white border rounded-4 shadow-sm">
+            <blockquote class="mb-0">
+              <p class="fs-5">"30 ദിവസത്തിനകം qualified leads 2x. Reports വളരെ സുതാര്യവും actionable."</p>
+              <footer class="text-secondary mt-2">-- Client Name, Industry</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-3">ബന്ധപ്പെടാം</h2>
+      <p class="text-center text-secondary mb-4">WhatsApp / Email / ഫോം -- 24 മണിക്കൂറിനകം റെസ്പോൺസ്.</p>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="bg-white border rounded-4 p-4 h-100">
+            <h5 class="mb-3">Quick Contact</h5>
+            <ul class="list-unstyled text-secondary">
+              <li>📞 +91 940072834</li>
+              <li>✉️ promyxdigitalmarketing.com</li>
+              <li>📍 tirur, Kerala</li>
+            </ul>
+            <div class="ratio ratio-16x9 rounded-4 overflow-hidden border">
+              <iframe
+                title="Location"
+                src="https://maps.google.com/maps?q=Kochi%20Kerala&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                style="border:0" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="bg-white border rounded-4 p-4 h-100">
+            <h5 class="mb-3">Project Brief</h5>
+            <form>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label required">name</label>
+                  <input type="text" class="form-control" placeholder="പൂർണ്ണ പേര്">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label required">ഇമെയിൽ</label>
+                  <input type="email" class="form-control" placeholder="promyxdigitakmarketing@gmail.com">
+                </div>
+                <div class="col-12">
+                  <label class="form-label">സേവനം</label>
+                  <select class="form-select">
+                    <option>SEO</option>
+                    <option>Performance Ads</option>
+                    <option>Social Media</option>
+                    <option>Web & Branding</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">ബജറ്റ് (ഐച്ഛികം)</label>
+                  <input type="text" class="form-control" placeholder="₹50k - ₹2L">
+                </div>
+                <div class="col-12">
+                  <label class="form-label required">സംക്ഷിപ്തം</label>
+                  <textarea class="form-control" rows="4" placeholder="പ്രോജക്റ്റ് ലക്ഷ്യങ്ങൾ, സമയരേഖ, പ്രധാന പ്രശ്നങ്ങൾ"></textarea>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-primary w-100" type="submit">Submit Request</button>
+                </div>
+              </div>
+              <small class="text-secondary d-block mt-2">GDPR-friendly. Only essential data collected.</small>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 border-top">
+    <div class="container d-flex flex-column flex-lg-row justify-content-between align-items-center gap-2">
+      <div class="text-secondary">© <span id="year"></span> നിങ്ങളുടെ കമ്പനി. All rights reserved.</div>
+      <div class="d-flex gap-3">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#home">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
